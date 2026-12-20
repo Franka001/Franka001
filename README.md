@@ -1,6 +1,9 @@
 # Zaryn Data & AI Automation Solutions
 ### Turning Business Data into Actionable Intelligence
 
+![Zaryn AI Automation Operations Dashboard](assets/zaryn-ai-automation-dashboard.svg)
+
+
 Zaryn Data & AI Automation Solutions helps small and mid-sized businesses streamline operations, reduce repetitive manual work, connect business systems, and make better decisions through data engineering, workflow automation, and practical AI-enabled solutions.
 
 **Founder:** Franka  
