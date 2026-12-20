@@ -1,93 +1,103 @@
-# Zaryn Data Engineering
-### Practical Data Solutions for Manufacturing & Wholesale Distribution
+# Zaryn Data & AI Automation Solutions
+### Turning Business Data into Actionable Intelligence
 
-Connect your operational data. Reduce manual reporting. Make business metrics easier to trust.
+Zaryn Data & AI Automation Solutions helps small and mid-sized businesses streamline operations, reduce repetitive manual work, connect business systems, and make better decisions through data engineering, workflow automation, and practical AI-enabled solutions.
 
-I'm Franka, founder of Zaryn Data Engineering in Anna, Texas. I provide independent, project-based data engineering services for smaller manufacturers and wholesale distributors with limited internal data engineering capacity.
+**Founder:** Franka  
+**Business model:** Technical B2B automation and data-solutions agency  
+**Initial focus:** Manufacturing, wholesale distribution, logistics, and professional services  
+**Engagement model:** Clearly scoped implementation projects with optional ongoing monitoring and support
 
-My professional background includes data engineering work in healthcare, aerospace, and body-shop businesses. Zaryn's current service focus is manufacturing and wholesale distribution.
+[Discuss a project](mailto:admin@zaryndata.onmicrosoft.com) · [Explore the portfolio](#portfolio) · [AI automation showcase](ai-automation/README.md)
 
-[Discuss a project](mailto:admin@zaryndata.onmicrosoft.com) · [Explore the showcases below](#portfolio-showcases)
+> Portfolio projects are demonstrations and design references using synthetic data. They are not represented as client deployments. Proposed architecture is distinguished from implemented and tested functionality in each project.
 
-## When to Bring Me In
+## What Zaryn Helps With
 
-- Your team combines database extracts and spreadsheets to prepare recurring reports.
-- Inventory, purchasing, sales, or production reports disagree across departments.
-- An existing SQL Server or SSIS process needs investigation, improvement, or documentation.
-- You need a defined integration or reporting project without hiring a full-time data engineer.
-- Your team needs a practical modernization assessment before committing to a new platform.
+- **AI document processing:** Extract and validate structured information from invoices, purchase orders, and business documents.
+- **Workflow automation:** Connect business applications, route requests, send notifications, and manage exception queues.
+- **Data integration:** Build and improve SQL-based data movement, transformation, and reconciliation processes.
+- **Business intelligence:** Develop Power BI dashboards and automated reporting for sales, inventory, fulfillment, and operations.
+- **AI-assisted reporting:** Generate grounded summaries from validated business metrics, with human review where needed.
 
-## Focused Project Services
+## Industries
 
-| Engagement | Scope we agree together | Typical deliverables |
-|---|---|---|
-| Data & Reporting Assessment | One operational reporting or integration problem | Source inventory, process map, risks, and a prioritized implementation proposal |
-| Integration & Reporting Pilot | A defined set of sources and business questions | Data transformations, validation checks, analytical outputs, and setup documentation |
-| SQL Server & SSIS Improvement | A specified workload or failure pattern | Findings, agreed code changes, reconciliation checks, and recovery instructions |
-| Operational Workflow Automation | A defined notification, approval, or exception process | Agreed workflow, error-handling approach, and handover documentation |
-
-Each engagement is scoped to solo delivery. Source access, acceptance criteria, schedule, licensing, and support boundaries are agreed before work begins. I work with the existing environment where appropriate; modernization is a decision, not a default requirement.
-
-## Portfolio Showcases
-
-These examples make the code, business rules, and reporting outputs available for inspection without requiring visitors to provision a cloud environment.
-
-### 1. Wholesale Inventory & Fulfillment Analytics
-
-How should partial shipments, cancellations, and promised dates affect fulfillment reporting?
-
-The local Python implementation calculates outstanding quantities and on-time fulfillment measures from synthetic order and shipment data. Tests cover expected results, invalid shipment records, and repeatable output. The broader inventory architecture is documented as a future extension.
-
-![Zaryn wholesale fulfillment reporting preview](https://raw.githubusercontent.com/Franka001/zaryn-distribution-inventory-analytics/main/reports/dashboard.png)
-
-[View code and setup](https://github.com/Franka001/zaryn-distribution-inventory-analytics) · [Read the reporting notes](https://github.com/Franka001/zaryn-distribution-inventory-analytics/tree/main/reports)
-
-### 2. Integration Modernization & Reconciliation
-
-How can a replacement load be checked for correctness and recover safely after a failure?
-
-The Python/SQLite reference implementation demonstrates incremental updates and deletes, checkpointing, full-state reconciliation, and transaction rollback. The assessment checklist connects these engineering controls to a proposed SQL Server and SSIS modernization engagement.
-
-![Zaryn modernization data-state reporting preview](https://raw.githubusercontent.com/Franka001/zaryn-ssis-modernization/main/reports/dashboard.png)
-
-[View code and setup](https://github.com/Franka001/zaryn-ssis-modernization) · [Read the reporting notes](https://github.com/Franka001/zaryn-ssis-modernization/tree/main/reports)
-
-### 3. Manufacturing Operations Analytics
-
-How can operational source data be organized into a documented analytics workflow?
-
-Explore the existing SQL scripts, sample-data assets, project structure, and proposed Fabric analytics architecture. The repository separates available artifacts from implementation and validation work still to be completed.
-
-[Explore the manufacturing project](https://github.com/Franka001/zaryn-manufacturing-analytics)
-
-### Evidence and Scope
-
-Portfolio demonstrations are separate from my professional employment history and are not presented as Zaryn client deployments. The two reporting previews are static Python-generated PNGs based on synthetic snapshots, not Power BI screenshots. The modernization runtime is SQLite, not SSIS or SQL Server. Proposed Microsoft cloud architectures are design work; no deployed ADF/Fabric environment, production scale, or client savings are claimed. Each repository documents its implementation scope and limitations.
-
-## Microsoft Technology Focus
-
-| Area | Technologies |
+| Industry | Example workflow opportunities |
 |---|---|
-| Data platforms | Microsoft Fabric, Azure Data Lake Storage, SQL Server |
-| Integration | Azure Data Factory, SQL Server Integration Services (SSIS) |
-| Transformation | SQL, PySpark, Python |
-| Automation | Power Automate, Azure Logic Apps |
-| Business reporting | Power BI |
+| Manufacturing | Production reporting, inventory exceptions, purchase-order processing |
+| Wholesale distribution | Order intake, invoice capture, stock and fulfillment reporting |
+| Logistics | Shipment status updates, exception notifications, operational summaries |
+| Professional services | Client intake, document routing, reminders, and reporting |
 
-This is my service technology focus, not a claim that every tool is implemented in each showcase.
+## Technology
 
-## How We Work Together
+| Capability | Technologies |
+|---|---|
+| Workflow orchestration | n8n, Microsoft Power Automate |
+| AI services | OpenAI API and approved model services |
+| Data engineering | SQL Server, SQL, Python, SSIS |
+| Microsoft cloud | Azure, Azure Data Factory, Microsoft Fabric |
+| Analytics | Power BI |
+| Source control and diagrams | GitHub, Markdown, Mermaid |
 
-1. Define the problem and the business decisions the output must support.
-2. Review source access, data quality, dependencies, and constraints.
-3. Agree a bounded scope, deliverables, acceptance checks, and price.
-4. Implement, validate, document, and hand over the agreed solution.
+Tools are selected per project. Listing a technology does not imply every showcase uses it or that a production deployment already exists.
 
-## Discuss Your Project
+## Portfolio
 
-Email [admin@zaryndata.onmicrosoft.com](mailto:admin@zaryndata.onmicrosoft.com) with your business challenge, source systems, and desired timeline.
+### 1. AI-Powered Invoice and Purchase Order Processing
+**Status: Architecture and implementation plan.** A proposed workflow for receiving documents, extracting fields with AI, validating values and duplicates, routing exceptions for human review, and storing approved records for reporting.
 
-Please send only a high-level overview initially. Do not send passwords, access tokens, personal information, or confidential datasets.
+[Open the AI automation showcase](ai-automation/README.md)
+
+### 2. Manufacturing Operations Analytics
+A Microsoft-focused portfolio project with SQL scripts, sample-data assets, and a proposed Fabric analytics workflow.
+
+[View repository](https://github.com/Franka001/zaryn-manufacturing-analytics)
+
+### 3. Wholesale Inventory & Fulfillment Analytics
+A local Python starter using synthetic order and shipment data to demonstrate fulfillment calculations and automated tests.
+
+[View repository](https://github.com/Franka001/zaryn-distribution-inventory-analytics)
+
+### 4. SQL Server & SSIS Modernization Blueprint
+A Python/SQLite reference demonstration of incremental loading, reconciliation, checkpointing, and rollback. It is not an SSIS or SQL Server deployment.
+
+[View repository](https://github.com/Franka001/zaryn-ssis-modernization)
+
+## How Engagements Work
+
+1. **Discover:** Clarify the business problem, current process, data sources, and desired outcome.
+2. **Scope:** Agree deliverables, exclusions, acceptance checks, timeline, access, and third-party costs.
+3. **Build:** Implement the agreed workflow with logging, validation, and appropriate approval steps.
+4. **Verify:** Test normal cases, exceptions, duplicate handling, failures, and reruns.
+5. **Handover:** Provide documentation, operating instructions, and optional support arrangements.
+
+## Engagement Types
+
+| Engagement | Typical deliverables |
+|---|---|
+| Automation assessment | Process map, integration review, risks, prioritized proposal |
+| Workflow pilot | One bounded workflow, validation, error handling, and handover |
+| AI document processing | Extraction, validation rules, exception review, and structured output |
+| Reporting automation | Data pipeline, documented metrics, Power BI report, refresh approach |
+| Ongoing support | Agreed monitoring, incident response, maintenance, and improvement hours |
+
+Illustrative package ranges and delivery boundaries are in the [AI automation pricing and delivery guide](ai-automation/docs/pricing-and-delivery.md). Final quotes depend on complexity, integration effort, risk, and acceptance criteria.
+
+## Security and Responsible Automation
+
+- Use synthetic data in public portfolio demonstrations.
+- Never commit passwords, API keys, access tokens, or customer records to GitHub.
+- Request only the minimum access needed and use customer-approved credentials and environments.
+- Validate AI-extracted values and route uncertain or high-impact actions to human review.
+- Log workflow outcomes without unnecessarily exposing sensitive document contents.
+- Agree retention, privacy, security, and regulatory requirements before processing customer data.
+
+## Discuss a Project
+
+Email [admin@zaryndata.onmicrosoft.com](mailto:admin@zaryndata.onmicrosoft.com) with a high-level description of the process you want to improve, the systems involved, and your desired timeline.
+
+Please do not send passwords, access tokens, personal information, or confidential datasets in an initial inquiry.
 
 ---
-Zaryn Data Engineering | Independent Project Delivery | Manufacturing & Wholesale Distribution
+**Zaryn Data & AI Automation Solutions** · Independent technical project delivery
