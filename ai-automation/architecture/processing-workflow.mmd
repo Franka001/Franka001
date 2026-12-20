@@ -1,0 +1,19 @@
+flowchart TD
+    A["Document received"] --> B["Validate file and create idempotency key"]
+    B --> C{"Already processed?"}
+    C -- "Yes" --> D["Stop duplicate; record outcome"]
+    C -- "No" --> E["Extract candidate fields with AI"]
+    E --> F["Validate schema, required fields,<br/>totals, supplier and currency"]
+    F --> G{"All business rules pass?"}
+    G -- "No" --> H["Human review"]
+    H --> I{"Reviewer approves?"}
+    I -- "No" --> J["Reject / request corrected document"]
+    I -- "Yes" --> K["Write approved record"]
+    G -- "Yes" --> K
+    K --> L["Confirm write and mark processed"]
+    L --> M["Update reporting dataset"]
+    E --> N["Log run ID, status and error code"]
+    F --> N
+    H --> N
+    K --> N
+    L --> N
