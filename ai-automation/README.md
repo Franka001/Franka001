@@ -24,13 +24,13 @@ Zaryn's proposed automation reduces manual rekeying by combining workflow orches
 
 ## High-Level Architecture
 
-![Proposed AI document automation architecture](architecture/ai-document-automation.mmd)
+See the [AI document automation architecture source](architecture/ai-document-automation.mmd). GitHub renders Mermaid when diagram source is placed in a fenced `mermaid` block; the source file is also available for reuse.
 
 The Mermaid source is available at [architecture/ai-document-automation.mmd](architecture/ai-document-automation.mmd).
 
 ## Workflow and Human Review
 
-![Proposed processing and exception workflow](architecture/processing-workflow.mmd)
+See the [processing workflow diagram source](architecture/processing-workflow.mmd).
 
 See [architecture/processing-workflow.mmd](architecture/processing-workflow.mmd).
 
