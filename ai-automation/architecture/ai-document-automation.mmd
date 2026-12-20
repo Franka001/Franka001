@@ -1,0 +1,17 @@
+flowchart LR
+    A["Approved intake<br/>Email / upload / API"] --> B["Workflow orchestration<br/>n8n or Power Automate"]
+    B --> C["File checks<br/>Type, size, malware controls"]
+    C --> D["AI extraction<br/>Candidate structured fields"]
+    D --> E["Deterministic validation<br/>Python / SQL rules"]
+    E --> F{"Validation passed<br/>and confidence acceptable?"}
+    F -- "No" --> G["Human review queue"]
+    G --> H{"Reviewer decision"}
+    H -- "Correct / approve" --> I["Approved structured record"]
+    H -- "Reject / request correction" --> J["Exception log"]
+    F -- "Yes" --> I
+    I --> K["SQL Server / approved business system"]
+    K --> L["Power BI operational reporting"]
+    B --> M["Run status, audit metadata<br/>and error handling"]
+    E --> M
+    G --> M
+    K --> M
